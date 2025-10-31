@@ -1,5 +1,5 @@
 # Configuracion FTPS
-FTPS_HOST=xmftps.fortinet.com.co
+FTPS_HOST=xmftps.acmedemo.com.co
 FTPS_USER=testuser1
 FTPS_PASSWORD=testpassword
 FTPS_PORT=210
